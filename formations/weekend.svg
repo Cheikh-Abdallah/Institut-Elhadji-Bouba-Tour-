@@ -1,0 +1,70 @@
+<svg width="300" height="200" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="weekendGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#f8f0ff" />
+      <stop offset="100%" style="stop-color:#e8e0f0" />
+    </linearGradient>
+  </defs>
+  
+  <rect width="300" height="200" fill="url(#weekendGradient)"/>
+  
+  <!-- Classes du week-end -->
+  <g transform="translate(150,100)">
+    <!-- Calendrier stylisé -->
+    <rect x="-80" y="-60" width="160" height="100" fill="rgba(255,255,255,0.9)" stroke="#C19A6B" stroke-width="3"/>
+    
+    <!-- En-tête du calendrier -->
+    <rect x="-80" y="-60" width="160" height="20" fill="#C19A6B"/>
+    <text x="0" y="-45" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="bold" fill="#0B614B">WEEK-END</text>
+    
+    <!-- Grille des jours -->
+    <g stroke="#C19A6B" stroke-width="1">
+      <line x1="-80" y1="-20" x2="80" y2="-20"/>
+      <line x1="-80" y1="0" x2="80" y2="0"/>
+      <line x1="-80" y1="20" x2="80" y2="20"/>
+      <line x1="-40" y1="-40" x2="-40" y2="40"/>
+      <line x1="0" y1="-40" x2="0" y2="40"/>
+      <line x1="40" y1="-40" x2="40" y2="40"/>
+    </g>
+    
+    <!-- Jours marqués -->
+    <text x="-60" y="-25" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#0B614B">SAM</text>
+    <text x="-20" y="-25" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#0B614B">DIM</text>
+    
+    <!-- Cases importantes -->
+    <rect x="-75" y="-15" width="30" height="15" fill="rgba(11,97,75,0.2)"/>
+    <rect x="-35" y="-15" width="30" height="15" fill="rgba(11,97,75,0.2)"/>
+    
+    <!-- Horaires -->
+    <text x="-60" y="-8" text-anchor="middle" font-family="sans-serif" font-size="8" fill="#0B614B">8h-12h</text>
+    <text x="-20" y="-8" text-anchor="middle" font-family="sans-serif" font-size="8" fill="#0B614B">8h-12h</text>
+    
+    <!-- Groupe d'étudiants -->
+    <g transform="translate(0,50)" fill="#0B614B">
+      <g transform="translate(-30,0)">
+        <circle cx="0" cy="0" r="8"/>
+        <rect x="-5" y="8" width="10" height="15" rx="1"/>
+      </g>
+      <g transform="translate(0,0)">
+        <circle cx="0" cy="0" r="8"/>
+        <rect x="-5" y="8" width="10" height="15" rx="1"/>
+      </g>
+      <g transform="translate(30,0)">
+        <circle cx="0" cy="0" r="8"/>
+        <rect x="-5" y="8" width="10" height="15" rx="1"/>
+      </g>
+    </g>
+    
+    <!-- Livre ouvert -->
+    <g transform="translate(0,15)">
+      <rect x="-15" y="-8" width="12" height="16" rx="2" fill="#8B4513"/>
+      <rect x="3" y="-8" width="12" height="16" rx="2" fill="#8B4513"/>
+      <rect x="-12" y="-6" width="8" height="12" fill="#F5DEB3"/>
+      <rect x="5" y="-6" width="8" height="12" fill="#F5DEB3"/>
+    </g>
+    
+    <!-- Panneau "WEEK-END" -->
+    <rect x="-50" y="-90" width="100" height="20" fill="#8B4513" rx="5"/>
+    <text x="0" y="-75" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="bold" fill="#C19A6B">COURS WEEK-END</text>
+  </g>
+</svg>

@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Page non trouvée - Institut Elhadji Bouba Touré</title>
+    <link rel="stylesheet" href="CSS/style.css">
+    <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Cairo:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="nav">
+            <div class="nav-container">
+                <div class="nav-brand">
+                    <img src="assets/images/logo.png" alt="Logo Institut Elhadji Bouba Touré" class="nav-logo">
+                    <span class="nav-title">Institut Elhadji Bouba Touré</span>
+                </div>
+                
+                <div class="nav-menu" id="navMenu">
+                    <a href="index.html" class="nav-link">Accueil</a>
+                    <a href="about.html" class="nav-link">À Propos</a>
+                    <a href="formations.html" class="nav-link">Formations</a>
+                    <a href="galerie.html" class="nav-link">Galerie</a>
+                    <a href="contact.html" class="nav-link">Contact</a>
+                </div>
+                
+                <div class="nav-toggle" id="navToggle">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <section class="error-404">
+            <div class="container">
+                <div class="error-content">
+                    <div class="error-icon">
+                        <i class="fas fa-exclamation-triangle"></i>
+                    </div>
+                    
+                    <h1 class="error-title">404</h1>
+                    <h2 class="error-subtitle">Page non trouvée</h2>
+                    
+                    <p class="error-text">
+                        Désolé, la page que vous recherchez n'existe pas ou a été déplacée.
+                        Nous vous invitons à retourner à l'accueil ou à explorer nos autres pages.
+                    </p>
+                    
+                    <div class="error-actions">
+                        <a href="index.html" class="btn btn-primary">
+                            <i class="fas fa-home"></i>
+                            Retour à l'Accueil
+                        </a>
+                        <a href="formations.html" class="btn btn-outline">
+                            <i class="fas fa-graduation-cap"></i>
+                            Nos Formations
+                        </a>
+                    </div>
+                    
+                    <div class="quick-links">
+                        <h3>Liens utiles :</h3>
+                        <div class="quick-links-grid">
+                            <a href="about.html" class="quick-link">
+                                <i class="fas fa-mosque"></i>
+                                <span>À Propos</span>
+                            </a>
+                            <a href="galerie.html" class="quick-link">
+                                <i class="fas fa-images"></i>
+                                <span>Galerie</span>
+                            </a>
+                            <a href="contact.html" class="quick-link">
+                                <i class="fas fa-phone"></i>
+                                <span>Contact</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <img src="assets/images/logo.png" alt="Logo Institut Elhadji Bouba Touré">
+                        <span>Institut Elhadji Bouba Touré</span>
+                    </div>
+                    <p class="footer-description">
+                        Un centre d'excellence pour l'enseignement coranique et l'éducation islamique à Dakar.
+                    </p>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Liens Rapides</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Accueil</a></li>
+                        <li><a href="about.html">À Propos</a></li>
+                        <li><a href="formations.html">Formations</a></li>
+                        <li><a href="galerie.html">Galerie</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <div class="footer-contact">
+                        <p><i class="fas fa-map-marker-alt"></i> Dakar, Mariste 2, Sénégal</p>
+                        <p><i class="fas fa-phone"></i> +221 77 508 39 69</p>
+                        <p><i class="fas fa-envelope"></i> institutelhadjiboubatoure@gmail.com</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <div class="footer-copyright">
+                    <p>&copy; 2024 Institut Elhadji Bouba Touré. Tous droits réservés.</p>
+                </div>
+                <div class="footer-social">
+                    <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Script -->
+    <script src="JS/script.js"></script>
+
+    <style>
+        .error-404 {
+            min-height: calc(100vh - 160px);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 80px 0;
+            background: linear-gradient(135deg, var(--light-beige) 0%, #fff 100%);
+        }
+
+        .error-content {
+            text-align: center;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        .error-icon {
+            font-size: 4rem;
+            color: var(--primary-gold);
+            margin-bottom: 2rem;
+            animation: bounce 2s infinite;
+        }
+
+        .error-title {
+            font-size: 8rem;
+            font-weight: 700;
+            color: var(--primary-green);
+            margin: 0;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.1);
+        }
+
+        .error-subtitle {
+            font-size: 2rem;
+            color: var(--text-dark);
+            margin: 1rem 0;
+            font-weight: 600;
+        }
+
+        .error-text {
+            font-size: 1.1rem;
+            color: var(--text-gray);
+            margin: 2rem 0;
+            line-height: 1.6;
+        }
+
+        .error-actions {
+            display: flex;
+            gap: 1rem;
+            justify-content: center;
+            margin: 3rem 0;
+        }
+
+        .quick-links {
+            margin-top: 3rem;
+        }
+
+        .quick-links h3 {
+            color: var(--primary-green);
+            margin-bottom: 1.5rem;
+            font-size: 1.3rem;
+        }
+
+        .quick-links-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 1rem;
+            max-width: 400px;
+            margin: 0 auto;
+        }
+
+        .quick-link {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 1rem;
+            background: white;
+            border-radius: 10px;
+            text-decoration: none;
+            color: var(--text-dark);
+            transition: all 0.3s ease;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        .quick-link:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 5px 20px rgba(0,0,0,0.15);
+            color: var(--primary-green);
+        }
+
+        .quick-link i {
+            font-size: 2rem;
+            color: var(--primary-gold);
+            margin-bottom: 0.5rem;
+        }
+
+        .quick-link:hover i {
+            color: var(--primary-green);
+        }
+
+        @keyframes bounce {
+            0%, 20%, 50%, 80%, 100% {
+                transform: translateY(0);
+            }
+            40% {
+                transform: translateY(-10px);
+            }
+            60% {
+                transform: translateY(-5px);
+            }
+        }
+
+        @media (max-width: 768px) {
+            .error-title {
+                font-size: 6rem;
+            }
+            
+            .error-subtitle {
+                font-size: 1.5rem;
+            }
+            
+            .error-actions {
+                flex-direction: column;
+                align-items: center;
+            }
+            
+            .quick-links-grid {
+                grid-template-columns: 1fr;
+                max-width: 300px;
+            }
+        }
+    </style>
+</body>
+</html>

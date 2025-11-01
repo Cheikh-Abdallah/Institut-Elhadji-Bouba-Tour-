@@ -1,0 +1,968 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Galerie photos et vidéos de l'Institut Elhadji Bouba Touré - Découvrez la vie de notre centre d'enseignement coranique à Dakar en images.">
+    <meta name="keywords" content="galerie institut coranique, photos école coranique Dakar, vidéos enseignement islamique, Institut Elhadji Bouba Touré images">
+    <meta name="author" content="Institut Elhadji Bouba Touré">
+    
+    <title>Galerie - Institut Elhadji Bouba Touré | Photos et Vidéos</title>
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="assets/images/logo.png">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- CSS Principal -->
+    <link rel="stylesheet" href="CSS/style.css">
+</head>
+<body>
+    <!-- ===================================
+         HEADER & NAVIGATION
+         ================================== -->
+    <header>
+        <nav class="navbar container">
+            <a href="index.html" class="logo">
+                <img src="assets/images/logo.png" alt="Logo Institut Elhadji Bouba Touré">
+                <span class="logo-text">Institut Elhadji Bouba Touré</span>
+            </a>
+            
+            <ul class="nav-menu">
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="about.html">À propos</a></li>
+                <li><a href="formations.html">Formations</a></li>
+                <li><a href="#" class="active">Galerie</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            
+            <div class="burger-menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <!-- ===================================
+         MAIN CONTENT
+         ================================== -->
+    <main style="margin-top: 80px;">
+        
+        <!-- ===================================
+             SECTION HÉROS GALERIE
+             ================================== -->
+        <section class="hero hero-galerie" style="height: 60vh;">
+            <div class="container">
+                <div class="hero-content fade-in">
+                    <h1>Galerie Photos & Vidéos</h1>
+                    <p class="subtitle">Découvrez la vie de notre institut en images et vidéos</p>
+                    <div class="cta-buttons">
+                        <a href="#photos" class="btn btn-primary">
+                            <i class="fas fa-images"></i> Voir les photos
+                        </a>
+                        <a href="#videos" class="btn btn-secondary">
+                            <i class="fas fa-video"></i> Voir les vidéos
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===================================
+             SECTION FILTRES GALERIE
+             ================================== -->
+        <section class="gallery-filters section-padding" style="padding-top: 40px; padding-bottom: 20px;">
+            <div class="container">
+                <div class="filter-buttons text-center">
+                    <button class="filter-btn active" data-filter="all">
+                        <i class="fas fa-th-large"></i> Tout voir
+                    </button>
+                    <button class="filter-btn" data-filter="classes">
+                        <i class="fas fa-chalkboard-teacher"></i> Salles de classe
+                    </button>
+                    <button class="filter-btn" data-filter="students">
+                        <i class="fas fa-user-graduate"></i> Étudiants
+                    </button>
+                    <button class="filter-btn" data-filter="ceremonies">
+                        <i class="fas fa-award"></i> Cérémonies
+                    </button>
+                    <button class="filter-btn" data-filter="activities">
+                        <i class="fas fa-running"></i> Activités
+                    </button>
+                    <button class="filter-btn" data-filter="infrastructure">
+                        <i class="fas fa-building"></i> Infrastructure
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===================================
+             SECTION GALERIE PHOTOS
+             ================================== -->
+        <section id="photos" class="photo-gallery section-padding" style="padding-top: 20px;">
+            <div class="container">
+                <div class="section-title fade-in">
+                    <h2>Galerie Photos</h2>
+                    <p>Un aperçu de la vie quotidienne à l'Institut Elhadji Bouba Touré</p>
+                </div>
+                
+                <div class="gallery-grid fade-in">
+                    <!-- Salles de classe -->
+                    <div class="gallery-item" data-category="classes">
+                        <img src="assets/images/gallery/classe-1.svg" alt="Salle de cours principale - Institut Elhadji Bouba Touré" 
+                             data-src="assets/images/gallery/classe-1.svg" class="lazy">
+                        <div class="gallery-overlay">
+                            <i class="fas fa-search-plus"></i>
+                            <div class="gallery-info">
+                                <h4>Salle de cours coranique</h4>
+                                <p>Espace dédié à l'apprentissage du Saint Coran</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="gallery-item" data-category="classes">
+                        <img src="assets/images/gallery/cercle-etude.svg" alt="Cours de récitation coranique" 
+                             data-src="assets/images/gallery/cercle-etude.svg" class="lazy">
+                        <div class="gallery-overlay">
+                            <i class="fas fa-search-plus"></i>
+                            <div class="gallery-info">
+                                <h4>Cercle d'étude coranique</h4>
+                                <p>Apprentissage en groupe avec les maîtres</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="gallery-item" data-category="classes">
+                        <img src="assets/images/gallery/bibliotheque.svg" alt="Bibliothèque islamique" 
+                             data-src="assets/images/gallery/bibliotheque.svg" class="lazy">
+                        <div class="gallery-overlay">
+                            <i class="fas fa-search-plus"></i>
+                            <div class="gallery-info">
+                                <h4>Bibliothèque islamique</h4>
+                                <p>Riche collection d'ouvrages religieux</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Étudiants -->
+                    <div class="gallery-item" data-category="students">
+                        <img src="assets/images/gallery/priere.svg" alt="Étudiants en prière collective" 
+                             data-src="assets/images/gallery/priere.svg" class="lazy">
+                        <div class="gallery-overlay">
+                            <i class="fas fa-search-plus"></i>
+                            <div class="gallery-info">
+                                <h4>Prière collective</h4>
+                                <p>Moment de spiritualité et de recueillement</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="gallery-item" data-category="students">
+                        <img src="assets/images/gallery/cercle-etude.svg" alt="Étudiants en cercle d'étude" 
+                             data-src="assets/images/gallery/cercle-etude.svg" class="lazy">
+                        <div class="gallery-overlay">
+                            <i class="fas fa-search-plus"></i>
+                            <div class="gallery-info">
+                                <h4>Cercle d'étude</h4>
+                                <p>Apprentissage collaboratif du Coran</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="gallery-item" data-category="activities">
+                        <img src="assets/images/gallery/cour-institut.svg" alt="Activités dans la cour" 
+                             data-src="assets/images/gallery/cour-institut.svg" class="lazy">
+                        <div class="gallery-overlay">
+                            <i class="fas fa-search-plus"></i>
+                            <div class="gallery-info">
+                                <h4>Cour de l'institut</h4>
+                                <p>Espace de détente et d'échanges</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Cérémonies -->
+                    <div class="gallery-item" data-category="ceremonies">
+                        <img src="assets/images/gallery/ceremonie.svg" alt="Cérémonie de remise de diplômes" 
+                             data-src="assets/images/gallery/ceremonie.svg" class="lazy">
+                        <div class="gallery-overlay">
+                            <i class="fas fa-search-plus"></i>
+                            <div class="gallery-info">
+                                <h4>Remise de diplômes</h4>
+                                <p>Célébration des nouveaux Hafiz</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="gallery-item" data-category="ceremonies">
+                        <img src="assets/images/gallery/ceremony-2.jpg" alt="Cérémonie d'ouverture année académique" 
+                             data-src="assets/images/gallery/ceremony-2.jpg" class="lazy">
+                        <div class="gallery-overlay">
+                            <i class="fas fa-search-plus"></i>
+                            <div class="gallery-info">
+                                <h4>Ouverture année académique</h4>
+                                <p>Accueil des nouveaux étudiants</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="gallery-item" data-category="ceremonies">
+                        <img src="assets/images/gallery/ceremony-3.jpg" alt="Concours de récitation coranique" 
+                             data-src="assets/images/gallery/ceremony-3.jpg" class="lazy">
+                        <div class="gallery-overlay">
+                            <i class="fas fa-search-plus"></i>
+                            <div class="gallery-info">
+                                <h4>Concours de récitation</h4>
+                                <p>Compétition annuelle entre étudiants</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Activités -->
+                    <div class="gallery-item" data-category="activities">
+                        <img src="assets/images/gallery/activity-1.jpg" alt="Activités sportives" 
+                             data-src="assets/images/gallery/activity-1.jpg" class="lazy">
+                        <div class="gallery-overlay">
+                            <i class="fas fa-search-plus"></i>
+                            <div class="gallery-info">
+                                <h4>Activités sportives</h4>
+                                <p>Football et autres sports collectifs</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="gallery-item" data-category="activities">
+                        <img src="assets/images/gallery/activity-2.jpg" alt="Sortie pédagogique" 
+                             data-src="assets/images/gallery/activity-2.jpg" class="lazy">
+                        <div class="gallery-overlay">
+                            <i class="fas fa-search-plus"></i>
+                            <div class="gallery-info">
+                                <h4>Sortie pédagogique</h4>
+                                <p>Visite de sites historiques islamiques</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="gallery-item" data-category="activities">
+                        <img src="assets/images/gallery/activity-3.jpg" alt="Activités manuelles" 
+                             data-src="assets/images/gallery/activity-3.jpg" class="lazy">
+                        <div class="gallery-overlay">
+                            <i class="fas fa-search-plus"></i>
+                            <div class="gallery-info">
+                                <h4>Activités manuelles</h4>
+                                <p>Ateliers créatifs et éducatifs</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Infrastructure -->
+                    <div class="gallery-item" data-category="infrastructure">
+                        <img src="assets/images/gallery/infra-1.jpg" alt="Mosquée de l'institut" 
+                             data-src="assets/images/gallery/infra-1.jpg" class="lazy">
+                        <div class="gallery-overlay">
+                            <i class="fas fa-search-plus"></i>
+                            <div class="gallery-info">
+                                <h4>Mosquée de l'institut</h4>
+                                <p>Lieu de prière et de recueillement</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="gallery-item" data-category="infrastructure">
+                        <img src="assets/images/gallery/infra-2.jpg" alt="Dortoirs étudiants" 
+                             data-src="assets/images/gallery/infra-2.jpg" class="lazy">
+                        <div class="gallery-overlay">
+                            <i class="fas fa-search-plus"></i>
+                            <div class="gallery-info">
+                                <h4>Dortoirs modernes</h4>
+                                <p>Hébergement confortable pour les internes</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="gallery-item" data-category="infrastructure">
+                        <img src="assets/images/gallery/infra-3.jpg" alt="Réfectoire" 
+                             data-src="assets/images/gallery/infra-3.jpg" class="lazy">
+                        <div class="gallery-overlay">
+                            <i class="fas fa-search-plus"></i>
+                            <div class="gallery-info">
+                                <h4>Réfectoire</h4>
+                                <p>Espace de restauration collective</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="gallery-item" data-category="infrastructure">
+                        <img src="assets/images/gallery/infra-4.jpg" alt="Cour de récréation" 
+                             data-src="assets/images/gallery/infra-4.jpg" class="lazy">
+                        <div class="gallery-overlay">
+                            <i class="fas fa-search-plus"></i>
+                            <div class="gallery-info">
+                                <h4>Cour de récréation</h4>
+                                <p>Espace de détente et de jeux</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="gallery-item" data-category="infrastructure">
+                        <img src="assets/images/gallery/infra-5.jpg" alt="Entrée principale" 
+                             data-src="assets/images/gallery/infra-5.jpg" class="lazy">
+                        <div class="gallery-overlay">
+                            <i class="fas fa-search-plus"></i>
+                            <div class="gallery-info">
+                                <h4>Entrée principale</h4>
+                                <p>Accueil des visiteurs et étudiants</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Photos supplémentaires pour diverses catégories -->
+                    <div class="gallery-item" data-category="students">
+                        <img src="assets/images/gallery/students-4.jpg" alt="Étudiants cours du week-end" 
+                             data-src="assets/images/gallery/students-4.jpg" class="lazy">
+                        <div class="gallery-overlay">
+                            <i class="fas fa-search-plus"></i>
+                            <div class="gallery-info">
+                                <h4>Cours du week-end</h4>
+                                <p>Étudiants adultes en formation</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="gallery-item" data-category="classes">
+                        <img src="assets/images/gallery/class-4.jpg" alt="Cours de langue arabe" 
+                             data-src="assets/images/gallery/class-4.jpg" class="lazy">
+                        <div class="gallery-overlay">
+                            <i class="fas fa-search-plus"></i>
+                            <div class="gallery-info">
+                                <h4>Cours de langue arabe</h4>
+                                <p>Apprentissage de la grammaire arabe</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="gallery-item" data-category="activities">
+                        <img src="assets/images/gallery/activity-4.jpg" alt="Conférence islamique" 
+                             data-src="assets/images/gallery/activity-4.jpg" class="lazy">
+                        <div class="gallery-overlay">
+                            <i class="fas fa-search-plus"></i>
+                            <div class="gallery-info">
+                                <h4>Conférence islamique</h4>
+                                <p>Intervention d'un érudit invité</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Bouton charger plus -->
+                <div class="text-center" style="margin-top: 40px;">
+                    <button id="load-more" class="btn btn-primary">
+                        <i class="fas fa-plus"></i> Charger plus de photos
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===================================
+             SECTION GALERIE VIDÉOS
+             ================================== -->
+        <section id="videos" class="video-gallery section-padding" style="background: var(--light-beige);">
+            <div class="container">
+                <div class="section-title fade-in">
+                    <h2>Galerie Vidéos</h2>
+                    <p>Découvrez nos activités en mouvement</p>
+                </div>
+                
+                <div class="video-grid fade-in">
+                    <!-- Vidéo 1 - Récitation coranique -->
+                    <div class="video-item">
+                        <div class="video-thumbnail">
+                            <img src="assets/images/video-thumbs/video-1.jpg" alt="Récitation coranique - Concours annuel">
+                            <div class="play-button">
+                                <i class="fas fa-play"></i>
+                            </div>
+                        </div>
+                        <div class="video-info">
+                            <h4>Concours de Récitation Coranique 2024</h4>
+                            <p>Highlights du concours annuel de récitation organisé par l'institut</p>
+                            <div class="video-meta">
+                                <span><i class="fas fa-calendar"></i> Mars 2024</span>
+                                <span><i class="fas fa-clock"></i> 8:32</span>
+                            </div>
+                        </div>
+                        <!-- Vidéo intégrée (sera chargée à la demande) -->
+                        <div class="video-embed" style="display: none;">
+                            <iframe width="100%" height="315" src="" frameborder="0" allowfullscreen></iframe>
+                        </div>
+                    </div>
+                    
+                    <!-- Vidéo 2 - Présentation institut -->
+                    <div class="video-item">
+                        <div class="video-thumbnail">
+                            <img src="assets/images/video-thumbs/video-2.jpg" alt="Présentation Institut Elhadji Bouba Touré">
+                            <div class="play-button">
+                                <i class="fas fa-play"></i>
+                            </div>
+                        </div>
+                        <div class="video-info">
+                            <h4>Présentation de l'Institut</h4>
+                            <p>Découvrez notre institut, nos infrastructures et notre méthode d'enseignement</p>
+                            <div class="video-meta">
+                                <span><i class="fas fa-calendar"></i> Janvier 2024</span>
+                                <span><i class="fas fa-clock"></i> 12:45</span>
+                            </div>
+                        </div>
+                        <div class="video-embed" style="display: none;">
+                            <iframe width="100%" height="315" src="" frameborder="0" allowfullscreen></iframe>
+                        </div>
+                    </div>
+                    
+                    <!-- Vidéo 3 - Témoignages -->
+                    <div class="video-item">
+                        <div class="video-thumbnail">
+                            <img src="assets/images/video-thumbs/video-3.jpg" alt="Témoignages anciens étudiants">
+                            <div class="play-button">
+                                <i class="fas fa-play"></i>
+                            </div>
+                        </div>
+                        <div class="video-info">
+                            <h4>Témoignages d'Anciens Étudiants</h4>
+                            <p>Parcours inspirants de nos diplômés devenus Hafiz du Coran</p>
+                            <div class="video-meta">
+                                <span><i class="fas fa-calendar"></i> Décembre 2023</span>
+                                <span><i class="fas fa-clock"></i> 15:20</span>
+                            </div>
+                        </div>
+                        <div class="video-embed" style="display: none;">
+                            <iframe width="100%" height="315" src="" frameborder="0" allowfullscreen></iframe>
+                        </div>
+                    </div>
+                    
+                    <!-- Vidéo 4 - Journée type -->
+                    <div class="video-item">
+                        <div class="video-thumbnail">
+                            <img src="assets/images/video-thumbs/video-4.jpg" alt="Une journée type à l'institut">
+                            <div class="play-button">
+                                <i class="fas fa-play"></i>
+                            </div>
+                        </div>
+                        <div class="video-info">
+                            <h4>Une Journée Type à l'Institut</h4>
+                            <p>Suivez nos étudiants dans leur quotidien d'apprentissage</p>
+                            <div class="video-meta">
+                                <span><i class="fas fa-calendar"></i> Novembre 2023</span>
+                                <span><i class="fas fa-clock"></i> 10:15</span>
+                            </div>
+                        </div>
+                        <div class="video-embed" style="display: none;">
+                            <iframe width="100%" height="315" src="" frameborder="0" allowfullscreen></iframe>
+                        </div>
+                    </div>
+                    
+                    <!-- Vidéo 5 - Cérémonie diplômes -->
+                    <div class="video-item">
+                        <div class="video-thumbnail">
+                            <img src="assets/images/video-thumbs/video-5.jpg" alt="Cérémonie remise diplômes 2023">
+                            <div class="play-button">
+                                <i class="fas fa-play"></i>
+                            </div>
+                        </div>
+                        <div class="video-info">
+                            <h4>Cérémonie de Remise des Diplômes 2023</h4>
+                            <p>Moments émouvants de la graduation de nos nouveaux Hafiz</p>
+                            <div class="video-meta">
+                                <span><i class="fas fa-calendar"></i> Juillet 2023</span>
+                                <span><i class="fas fa-clock"></i> 25:30</span>
+                            </div>
+                        </div>
+                        <div class="video-embed" style="display: none;">
+                            <iframe width="100%" height="315" src="" frameborder="0" allowfullscreen></iframe>
+                        </div>
+                    </div>
+                    
+                    <!-- Vidéo 6 - Cours Tajwid -->
+                    <div class="video-item">
+                        <div class="video-thumbnail">
+                            <img src="assets/images/video-thumbs/video-6.jpg" alt="Cours de Tajwid">
+                            <div class="play-button">
+                                <i class="fas fa-play"></i>
+                            </div>
+                        </div>
+                        <div class="video-info">
+                            <h4>Cours de Tajwid - Techniques de Récitation</h4>
+                            <p>Apprentissage des règles de récitation coranique avec nos maîtres</p>
+                            <div class="video-meta">
+                                <span><i class="fas fa-calendar"></i> Octobre 2023</span>
+                                <span><i class="fas fa-clock"></i> 18:45</span>
+                            </div>
+                        </div>
+                        <div class="video-embed" style="display: none;">
+                            <iframe width="100%" height="315" src="" frameborder="0" allowfullscreen></iframe>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===================================
+             SECTION STATISTIQUES GALERIE
+             ================================== -->
+        <section class="gallery-stats section-padding">
+            <div class="container">
+                <div class="stats-grid fade-in">
+                    <div class="stat-item" style="text-align: center; background: white; padding: 30px; border-radius: 10px; box-shadow: 0 4px 15px rgba(11, 97, 75, 0.1);">
+                        <div class="stat-number" style="font-size: 3rem; color: var(--primary-green); font-weight: 700;">
+                            <span class="counter" data-target="500">0</span>+
+                        </div>
+                        <h4 style="color: var(--primary-gold); margin: 10px 0;">Photos dans notre galerie</h4>
+                        <p style="color: var(--light-gray);">Moments capturés au fil des ans</p>
+                    </div>
+                    
+                    <div class="stat-item" style="text-align: center; background: white; padding: 30px; border-radius: 10px; box-shadow: 0 4px 15px rgba(11, 97, 75, 0.1);">
+                        <div class="stat-number" style="font-size: 3rem; color: var(--primary-green); font-weight: 700;">
+                            <span class="counter" data-target="25">0</span>+
+                        </div>
+                        <h4 style="color: var(--primary-gold); margin: 10px 0;">Vidéos documentaires</h4>
+                        <p style="color: var(--light-gray);">Témoignages et présentations</p>
+                    </div>
+                    
+                    <div class="stat-item" style="text-align: center; background: white; padding: 30px; border-radius: 10px; box-shadow: 0 4px 15px rgba(11, 97, 75, 0.1);">
+                        <div class="stat-number" style="font-size: 3rem; color: var(--primary-green); font-weight: 700;">
+                            <span class="counter" data-target="15">0</span>
+                        </div>
+                        <h4 style="color: var(--primary-gold); margin: 10px 0;">Années d'archives</h4>
+                        <p style="color: var(--light-gray);">Histoire vivante de l'institut</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===================================
+             SECTION CONTACT GALERIE
+             ================================== -->
+        <section class="gallery-contact section-padding" style="background: linear-gradient(135deg, var(--primary-green), #0a5640); color: white;">
+            <div class="container text-center">
+                <div class="fade-in">
+                    <h2 style="color: white; margin-bottom: 20px;">Partagez Vos Moments</h2>
+                    <p class="subtitle" style="color: rgba(255,255,255,0.9); margin-bottom: 40px;">
+                        Vous avez des photos ou vidéos de l'institut ? Partagez-les avec nous !
+                    </p>
+                    <div class="cta-buttons">
+                        <a href="contact.html" class="btn btn-secondary">
+                            <i class="fas fa-camera"></i> Partager des photos
+                        </a>
+                        <a href="mailto:institutelhadjiboubatoure@gmail.com" class="btn" style="background: rgba(255,255,255,0.2); color: white; border: 2px solid white;">
+                            <i class="fas fa-envelope"></i> Nous contacter
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ===================================
+         FOOTER
+         ================================== -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <!-- À propos -->
+                <div class="footer-section">
+                    <h3>Institut Elhadji Bouba Touré</h3>
+                    <p>
+                        Centre d'excellence dédié à l'enseignement coranique et à la formation 
+                        spirituelle. Découvrez notre histoire en images.
+                    </p>
+                    <div class="social-links">
+                        <a href="https://www.facebook.com/instituelhadjiboubatoure" target="_blank" 
+                           aria-label="Facebook">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="https://www.instagram.com/instituelhadjiboubatoure" target="_blank" 
+                           aria-label="Instagram">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="https://www.youtube.com/c/instituelhadjiboubatoure" target="_blank" 
+                           aria-label="YouTube">
+                            <i class="fab fa-youtube"></i>
+                        </a>
+                        <a href="https://t.me/instituelhadjiboubatoure" target="_blank" 
+                           aria-label="Telegram">
+                            <i class="fab fa-telegram"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Galerie -->
+                <div class="footer-section">
+                    <h3>Notre galerie</h3>
+                    <ul>
+                        <li><a href="#photos">Photos</a></li>
+                        <li><a href="#videos">Vidéos</a></li>
+                        <li><a href="#" onclick="filterGallery('ceremonies')">Cérémonies</a></li>
+                        <li><a href="#" onclick="filterGallery('students')">Étudiants</a></li>
+                    </ul>
+                </div>
+                
+                <!-- Liens rapides -->
+                <div class="footer-section">
+                    <h3>Liens rapides</h3>
+                    <ul>
+                        <li><a href="index.html">Accueil</a></li>
+                        <li><a href="about.html">À propos</a></li>
+                        <li><a href="formations.html">Formations</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <!-- Contact -->
+                <div class="footer-section">
+                    <h3>Contact</h3>
+                    <ul>
+                        <li>
+                            <i class="fas fa-map-marker-alt"></i>
+                            Dakar, Mariste 2, Sénégal
+                        </li>
+                        <li>
+                            <i class="fas fa-phone"></i>
+                            <a href="tel:+221775083969">+221 77 508 39 69</a>
+                        </li>
+                        <li>
+                            <i class="fas fa-phone"></i>
+                            <a href="tel:+221781154883">+221 78 115 48 83</a>
+                        </li>
+                        <li>
+                            <i class="fas fa-envelope"></i>
+                            <a href="mailto:institutelhadjiboubatoure@gmail.com">
+                                institutelhadjiboubatoure@gmail.com
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 Institut Elhadji Bouba Touré. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="JS/script.js"></script>
+    
+    <!-- Script spécifique à la galerie -->
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            
+            // ===================================
+            // FILTRAGE DE LA GALERIE
+            // ===================================
+            const filterButtons = document.querySelectorAll('.filter-btn');
+            const galleryItems = document.querySelectorAll('.gallery-item');
+            
+            filterButtons.forEach(button => {
+                button.addEventListener('click', function() {
+                    const filter = this.getAttribute('data-filter');
+                    
+                    // Mettre à jour les boutons actifs
+                    filterButtons.forEach(btn => btn.classList.remove('active'));
+                    this.classList.add('active');
+                    
+                    // Filtrer les éléments
+                    filterGallery(filter);
+                });
+            });
+            
+            function filterGallery(filter) {
+                galleryItems.forEach(item => {
+                    if (filter === 'all' || item.getAttribute('data-category') === filter) {
+                        item.style.display = 'block';
+                        setTimeout(() => {
+                            item.style.opacity = '1';
+                            item.style.transform = 'scale(1)';
+                        }, 100);
+                    } else {
+                        item.style.opacity = '0';
+                        item.style.transform = 'scale(0.8)';
+                        setTimeout(() => {
+                            item.style.display = 'none';
+                        }, 300);
+                    }
+                });
+            }
+            
+            // Rendre la fonction accessible globalement
+            window.filterGallery = filterGallery;
+            
+            // ===================================
+            // GESTION DES VIDÉOS
+            // ===================================
+            const videoItems = document.querySelectorAll('.video-item');
+            const videoUrls = [
+                'https://www.youtube.com/embed/dQw4w9WgXcQ', // Remplacer par vraies URLs
+                'https://www.youtube.com/embed/dQw4w9WgXcQ',
+                'https://www.youtube.com/embed/dQw4w9WgXcQ',
+                'https://www.youtube.com/embed/dQw4w9WgXcQ',
+                'https://www.youtube.com/embed/dQw4w9WgXcQ',
+                'https://www.youtube.com/embed/dQw4w9WgXcQ'
+            ];
+            
+            videoItems.forEach((item, index) => {
+                const playButton = item.querySelector('.play-button');
+                const thumbnail = item.querySelector('.video-thumbnail');
+                const embed = item.querySelector('.video-embed');
+                const iframe = embed.querySelector('iframe');
+                
+                playButton.addEventListener('click', function() {
+                    thumbnail.style.display = 'none';
+                    embed.style.display = 'block';
+                    iframe.src = videoUrls[index];
+                });
+            });
+            
+            // ===================================
+            // BOUTON CHARGER PLUS
+            // ===================================
+            const loadMoreBtn = document.getElementById('load-more');
+            let visibleItems = 12; // Nombre d'éléments visibles initialement
+            
+            // Masquer les éléments supplémentaires au démarrage
+            galleryItems.forEach((item, index) => {
+                if (index >= visibleItems) {
+                    item.style.display = 'none';
+                }
+            });
+            
+            loadMoreBtn.addEventListener('click', function() {
+                const hiddenItems = Array.from(galleryItems).slice(visibleItems, visibleItems + 6);
+                
+                hiddenItems.forEach(item => {
+                    item.style.display = 'block';
+                    item.style.opacity = '0';
+                    item.style.transform = 'translateY(20px)';
+                    
+                    setTimeout(() => {
+                        item.style.opacity = '1';
+                        item.style.transform = 'translateY(0)';
+                    }, 100);
+                });
+                
+                visibleItems += 6;
+                
+                // Masquer le bouton si tous les éléments sont visibles
+                if (visibleItems >= galleryItems.length) {
+                    loadMoreBtn.style.display = 'none';
+                }
+            });
+            
+            // ===================================
+            // ANIMATION AU SCROLL POUR LES STATS
+            // ===================================
+            const observerOptions = {
+                threshold: 0.1,
+                rootMargin: '0px 0px -50px 0px'
+            };
+            
+            const observer = new IntersectionObserver(function(entries) {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('visible');
+                        
+                        // Animer les compteurs si c'est une section de stats
+                        const counters = entry.target.querySelectorAll('.counter');
+                        counters.forEach(counter => {
+                            animateCounter(counter);
+                        });
+                    }
+                });
+            }, observerOptions);
+            
+            document.querySelectorAll('.fade-in').forEach(element => {
+                observer.observe(element);
+            });
+            
+            function animateCounter(counter) {
+                const target = parseInt(counter.getAttribute('data-target'));
+                const increment = target / 100;
+                let current = 0;
+                
+                const timer = setInterval(() => {
+                    current += increment;
+                    if (current >= target) {
+                        counter.textContent = target;
+                        clearInterval(timer);
+                    } else {
+                        counter.textContent = Math.floor(current);
+                    }
+                }, 20);
+            }
+        });
+    </script>
+    
+    <!-- Styles spécifiques à la galerie -->
+    <style>
+        /* Styles des boutons de filtre */
+        .filter-buttons {
+            margin-bottom: 40px;
+        }
+        
+        .filter-btn {
+            background: white;
+            border: 2px solid var(--primary-green);
+            color: var(--primary-green);
+            padding: 10px 20px;
+            margin: 5px;
+            border-radius: var(--border-radius);
+            cursor: pointer;
+            transition: var(--transition);
+            font-weight: 500;
+        }
+        
+        .filter-btn:hover,
+        .filter-btn.active {
+            background: var(--primary-green);
+            color: white;
+        }
+        
+        /* Styles des éléments de galerie */
+        .gallery-item {
+            transition: all 0.3s ease;
+        }
+        
+        .gallery-info {
+            position: absolute;
+            bottom: 20px;
+            left: 20px;
+            right: 20px;
+            color: white;
+            opacity: 0;
+            transform: translateY(20px);
+            transition: all 0.3s ease;
+        }
+        
+        .gallery-item:hover .gallery-info {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        
+        .gallery-info h4 {
+            font-size: 1.1rem;
+            margin-bottom: 5px;
+        }
+        
+        .gallery-info p {
+            font-size: 0.9rem;
+            opacity: 0.9;
+        }
+        
+        /* Styles des vidéos */
+        .video-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+        
+        .video-item {
+            background: white;
+            border-radius: var(--border-radius);
+            box-shadow: var(--shadow);
+            overflow: hidden;
+            transition: var(--transition);
+        }
+        
+        .video-item:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-hover);
+        }
+        
+        .video-thumbnail {
+            position: relative;
+            cursor: pointer;
+        }
+        
+        .video-thumbnail img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+        
+        .play-button {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 60px;
+            height: 60px;
+            background: rgba(11, 97, 75, 0.9);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 1.5rem;
+            transition: var(--transition);
+        }
+        
+        .play-button:hover {
+            background: var(--primary-green);
+            transform: translate(-50%, -50%) scale(1.1);
+        }
+        
+        .video-info {
+            padding: 20px;
+        }
+        
+        .video-info h4 {
+            color: var(--primary-green);
+            margin-bottom: 10px;
+            font-size: 1.1rem;
+        }
+        
+        .video-info p {
+            color: var(--light-gray);
+            margin-bottom: 15px;
+            line-height: 1.5;
+        }
+        
+        .video-meta {
+            display: flex;
+            gap: 20px;
+            font-size: 0.9rem;
+            color: var(--primary-gold);
+        }
+        
+        .video-meta span {
+            display: flex;
+            align-items: center;
+            gap: 5px;
+        }
+        
+        /* Responsive */
+        @media (max-width: 768px) {
+            .filter-btn {
+                display: block;
+                width: 100%;
+                margin: 5px 0;
+            }
+            
+            .video-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .gallery-grid {
+                grid-template-columns: 1fr 1fr;
+                gap: 15px;
+            }
+        }
+        
+        @media (max-width: 480px) {
+            .gallery-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</body>
+</html>
