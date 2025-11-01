@@ -1,0 +1,59 @@
+<svg width="400" height="300" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="img3Gradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#fff8e7" />
+      <stop offset="100%" style="stop-color:#f0e8d0" />
+    </linearGradient>
+  </defs>
+  
+  <rect width="400" height="300" fill="url(#img3Gradient)"/>
+  
+  <!-- Bibliothèque -->
+  <g transform="translate(200,150)">
+    <!-- Étagères -->
+    <g stroke="#8B4513" stroke-width="2" fill="none">
+      <rect x="-150" y="-100" width="300" height="200"/>
+      <line x1="-150" y1="-50" x2="150" y2="-50"/>
+      <line x1="-150" y1="0" x2="150" y2="0"/>
+      <line x1="-150" y1="50" x2="150" y2="50"/>
+      <line x1="-50" y1="-100" x2="-50" y2="100"/>
+      <line x1="50" y1="-100" x2="50" y2="100"/>
+    </g>
+    
+    <!-- Livres sur les étagères -->
+    <g fill="#C19A6B">
+      <!-- Étagère du haut -->
+      <rect x="-140" y="-90" width="8" height="35"/>
+      <rect x="-130" y="-90" width="8" height="35"/>
+      <rect x="-120" y="-90" width="8" height="35"/>
+      <rect x="-60" y="-90" width="8" height="35"/>
+      <rect x="-50" y="-90" width="8" height="35"/>
+      <rect x="60" y="-90" width="8" height="35"/>
+      <rect x="70" y="-90" width="8" height="35"/>
+      
+      <!-- Étagère du milieu -->
+      <rect x="-140" y="-40" width="8" height="35"/>
+      <rect x="-130" y="-40" width="8" height="35"/>
+      <rect x="-60" y="-40" width="8" height="35"/>
+      <rect x="-50" y="-40" width="8" height="35"/>
+      <rect x="-40" y="-40" width="8" height="35"/>
+      <rect x="60" y="-40" width="8" height="35"/>
+      <rect x="70" y="-40" width="8" height="35"/>
+      <rect x="80" y="-40" width="8" height="35"/>
+    </g>
+    
+    <!-- Livres verts (Coran) -->
+    <g fill="#0B614B">
+      <rect x="-110" y="-90" width="8" height="35"/>
+      <rect x="-100" y="-90" width="8" height="35"/>
+      <rect x="-30" y="-40" width="8" height="35"/>
+      <rect x="-20" y="-40" width="8" height="35"/>
+    </g>
+    
+    <!-- Table de lecture -->
+    <rect x="-40" y="70" width="80" height="25" fill="#8B4513"/>
+    <rect x="-35" y="75" width="20" height="15" fill="#F5DEB3"/>
+  </g>
+  
+  <text x="200" y="280" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#666">Bibliothèque islamique</text>
+</svg>

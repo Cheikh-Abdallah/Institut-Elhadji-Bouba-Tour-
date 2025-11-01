@@ -1,0 +1,56 @@
+<svg width="1920" height="1080" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <!-- Gradient principal -->
+    <linearGradient id="mainGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0B614B;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#1a7a5c;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#C19A6B;stop-opacity:1" />
+    </linearGradient>
+    
+    <!-- Motif répétitif islamique -->
+    <pattern id="pattern" patternUnits="userSpaceOnUse" width="200" height="200">
+      <rect width="200" height="200" fill="none"/>
+      
+      <!-- Étoiles géométriques -->
+      <g fill="rgba(255,255,255,0.1)" transform="translate(100,100)">
+        <polygon points="0,-50 15,-15 50,0 15,15 0,50 -15,15 -50,0 -15,-15" />
+        <circle cx="0" cy="0" r="30" fill="none" stroke="rgba(255,255,255,0.05)" stroke-width="2"/>
+      </g>
+      
+      <!-- Motifs aux coins -->
+      <g fill="none" stroke="rgba(255,255,255,0.03)" stroke-width="1">
+        <circle cx="0" cy="0" r="20"/>
+        <circle cx="200" cy="0" r="20"/>
+        <circle cx="0" cy="200" r="20"/>
+        <circle cx="200" cy="200" r="20"/>
+      </g>
+    </pattern>
+    
+    <!-- Overlay subtil -->
+    <radialGradient id="overlay" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" style="stop-color:rgba(193,154,107,0.1);stop-opacity:1" />
+      <stop offset="100%" style="stop-color:rgba(11,97,75,0.2);stop-opacity:1" />
+    </radialGradient>
+  </defs>
+  
+  <!-- Fond principal -->
+  <rect width="1920" height="1080" fill="url(#mainGradient)"/>
+  
+  <!-- Motif décoratif -->
+  <rect width="1920" height="1080" fill="url(#pattern)"/>
+  
+  <!-- Overlay final -->
+  <rect width="1920" height="1080" fill="url(#overlay)"/>
+  
+  <!-- Éléments décoratifs centraux -->
+  <g transform="translate(960,540)" opacity="0.1">
+    <!-- Grande étoile centrale -->
+    <polygon points="0,-80 20,-20 80,0 20,20 0,80 -20,20 -80,0 -20,-20" 
+             fill="rgba(255,255,255,0.2)" stroke="rgba(255,255,255,0.1)" stroke-width="2"/>
+    
+    <!-- Cercles concentriques -->
+    <circle cx="0" cy="0" r="120" fill="none" stroke="rgba(255,255,255,0.05)" stroke-width="1"/>
+    <circle cx="0" cy="0" r="160" fill="none" stroke="rgba(255,255,255,0.03)" stroke-width="1"/>
+    <circle cx="0" cy="0" r="200" fill="none" stroke="rgba(255,255,255,0.02)" stroke-width="1"/>
+  </g>
+</svg>

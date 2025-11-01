@@ -1,0 +1,43 @@
+<svg width="1920" height="1080" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="aboutGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0B614B;stop-opacity:0.9" />
+      <stop offset="100%" style="stop-color:#C19A6B;stop-opacity:0.8" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Fond livre ouvert -->
+  <rect width="1920" height="1080" fill="#2d5a47"/>
+  
+  <!-- Livre ouvert stylisé -->
+  <g transform="translate(960,540)" opacity="0.4">
+    <!-- Pages du livre -->
+    <rect x="-250" y="-150" width="200" height="300" rx="10" fill="rgba(255,248,220,0.8)"/>
+    <rect x="50" y="-150" width="200" height="300" rx="10" fill="rgba(255,248,220,0.8)"/>
+    <!-- Reliure -->
+    <rect x="-50" y="-150" width="100" height="300" fill="rgba(139,69,19,0.6)"/>
+    <!-- Lignes de texte -->
+    <g stroke="rgba(11,97,75,0.3)" stroke-width="2">
+      <line x1="-230" y1="-100" x2="-70" y2="-100"/>
+      <line x1="-230" y1="-70" x2="-70" y2="-70"/>
+      <line x1="-230" y1="-40" x2="-70" y2="-40"/>
+      <line x1="70" y1="-100" x2="230" y2="-100"/>
+      <line x1="70" y1="-70" x2="230" y2="-70"/>
+      <line x1="70" y1="-40" x2="230" y2="-40"/>
+    </g>
+  </g>
+  
+  <!-- Motifs décoratifs -->
+  <g transform="translate(300,200)" opacity="0.2">
+    <circle cx="0" cy="0" r="80" fill="none" stroke="rgba(193,154,107,0.5)" stroke-width="3"/>
+    <polygon points="0,-40 12,-12 40,0 12,12 0,40 -12,12 -40,0 -12,-12" fill="rgba(193,154,107,0.3)"/>
+  </g>
+  
+  <g transform="translate(1620,800)" opacity="0.2">
+    <circle cx="0" cy="0" r="60" fill="none" stroke="rgba(193,154,107,0.5)" stroke-width="3"/>
+    <polygon points="0,-30 9,-9 30,0 9,9 0,30 -9,9 -30,0 -9,-9" fill="rgba(193,154,107,0.3)"/>
+  </g>
+  
+  <!-- Gradient overlay -->
+  <rect width="1920" height="1080" fill="url(#aboutGradient)"/>
+</svg>

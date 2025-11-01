@@ -1,0 +1,47 @@
+<svg width="200" height="250" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="coordGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#f8f8f8" />
+      <stop offset="100%" style="stop-color:#e8e8e8" />
+    </linearGradient>
+  </defs>
+  
+  <rect width="200" height="250" fill="url(#coordGradient)"/>
+  
+  <!-- Portrait coordinateur -->
+  <g transform="translate(100,125)">
+    <!-- Visage -->
+    <circle cx="0" cy="-20" r="35" fill="#CD853F"/>
+    
+    <!-- Cheveux -->
+    <ellipse cx="0" cy="-40" rx="35" ry="20" fill="#2F4F4F"/>
+    
+    <!-- Yeux -->
+    <circle cx="-10" cy="-25" r="2" fill="#000"/>
+    <circle cx="10" cy="-25" r="2" fill="#000"/>
+    
+    <!-- Nez -->
+    <ellipse cx="0" cy="-15" rx="2" ry="5" fill="#A0522D"/>
+    
+    <!-- Bouche -->
+    <ellipse cx="0" cy="-8" rx="3" ry="1" fill="#8B4513"/>
+    
+    <!-- Habit moderne -->
+    <rect x="-30" y="15" width="60" height="70" rx="8" fill="#4682B4"/>
+    <rect x="-25" y="20" width="50" height="60" rx="6" fill="#B0E0E6" opacity="0.7"/>
+    
+    <!-- Cravate -->
+    <rect x="-4" y="15" width="8" height="40" fill="#C19A6B"/>
+    <polygon points="-4,55 4,55 0,65" fill="#C19A6B"/>
+    
+    <!-- Badge/insigne -->
+    <rect x="15" y="25" width="12" height="8" rx="2" fill="#FFD700"/>
+    <text x="21" y="30" text-anchor="middle" font-family="sans-serif" font-size="6" fill="#000">ID</text>
+    
+    <!-- Stylo dans la poche -->
+    <rect x="-20" y="20" width="2" height="12" fill="#000"/>
+    <circle cx="-19" cy="20" r="1" fill="#C19A6B"/>
+  </g>
+  
+  <text x="100" y="230" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0B614B">Coordinateur</text>
+</svg>

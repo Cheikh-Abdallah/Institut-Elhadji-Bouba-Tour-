@@ -1,0 +1,67 @@
+<svg width="400" height="300" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="img5Gradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#f8f0e8" />
+      <stop offset="100%" style="stop-color:#e8d8c8" />
+    </linearGradient>
+  </defs>
+  
+  <rect width="400" height="300" fill="url(#img5Gradient)"/>
+  
+  <!-- Cérémonie de remise de diplômes -->
+  <g transform="translate(200,150)">
+    <!-- Estrade -->
+    <rect x="-120" y="50" width="240" height="40" fill="#8B4513"/>
+    <rect x="-120" y="45" width="240" height="5" fill="#C19A6B"/>
+    
+    <!-- Directeur/Imam sur l'estrade -->
+    <g transform="translate(0,30)" fill="#0B614B">
+      <circle cx="0" cy="0" r="12"/>
+      <rect x="-8" y="12" width="16" height="25" rx="2"/>
+      <!-- Turban -->
+      <ellipse cx="0" cy="-8" rx="15" ry="8" fill="#C19A6B"/>
+    </g>
+    
+    <!-- Diplômé recevant son certificat -->
+    <g transform="translate(30,30)" fill="#0B614B">
+      <circle cx="0" cy="0" r="10"/>
+      <rect x="-6" y="10" width="12" height="20" rx="2"/>
+    </g>
+    
+    <!-- Certificat -->
+    <rect x="15" y="20" width="25" height="18" fill="#F5DEB3" stroke="#C19A6B" stroke-width="1"/>
+    <text x="27" y="30" text-anchor="middle" font-family="serif" font-size="6" fill="#8B4513">شهادة</text>
+    
+    <!-- Audience -->
+    <g fill="#0B614B">
+      <g transform="translate(-80,-20)">
+        <circle cx="0" cy="0" r="8"/>
+        <rect x="-5" y="8" width="10" height="15" rx="1"/>
+      </g>
+      <g transform="translate(-50,-20)">
+        <circle cx="0" cy="0" r="8"/>
+        <rect x="-5" y="8" width="10" height="15" rx="1"/>
+      </g>
+      <g transform="translate(-20,-20)">
+        <circle cx="0" cy="0" r="8"/>
+        <rect x="-5" y="8" width="10" height="15" rx="1"/>
+      </g>
+      <g transform="translate(80,-20)">
+        <circle cx="0" cy="0" r="8"/>
+        <rect x="-5" y="8" width="10" height="15" rx="1"/>
+      </g>
+      <g transform="translate(110,-20)">
+        <circle cx="0" cy="0" r="8"/>
+        <rect x="-5" y="8" width="10" height="15" rx="1"/>
+      </g>
+    </g>
+    
+    <!-- Décoration -->
+    <g stroke="#C19A6B" stroke-width="2" fill="none">
+      <path d="M-150,90 Q-130,70 -110,90"/>
+      <path d="M110,90 Q130,70 150,90"/>
+    </g>
+  </g>
+  
+  <text x="200" y="280" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#666">Cérémonie de remise des diplômes</text>
+</svg>

@@ -1,0 +1,46 @@
+<svg width="200" height="250" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="dirGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#f8f8f8" />
+      <stop offset="100%" style="stop-color:#e8e8e8" />
+    </linearGradient>
+  </defs>
+  
+  <rect width="200" height="250" fill="url(#dirGradient)"/>
+  
+  <!-- Portrait du directeur -->
+  <g transform="translate(100,125)">
+    <!-- Visage -->
+    <circle cx="0" cy="-20" r="40" fill="#D2B48C"/>
+    
+    <!-- Turban/Chéchia -->
+    <ellipse cx="0" cy="-45" rx="42" ry="25" fill="#C19A6B"/>
+    <ellipse cx="0" cy="-50" rx="35" ry="20" fill="#8B4513"/>
+    
+    <!-- Barbe -->
+    <ellipse cx="0" cy="5" rx="25" ry="15" fill="#696969"/>
+    
+    <!-- Yeux -->
+    <circle cx="-12" cy="-25" r="3" fill="#000"/>
+    <circle cx="12" cy="-25" r="3" fill="#000"/>
+    
+    <!-- Nez -->
+    <ellipse cx="0" cy="-15" rx="3" ry="6" fill="#C19A6B"/>
+    
+    <!-- Bouche -->
+    <ellipse cx="0" cy="-8" rx="4" ry="2" fill="#8B4513"/>
+    
+    <!-- Habit traditionnel -->
+    <rect x="-35" y="20" width="70" height="80" rx="10" fill="#0B614B"/>
+    <rect x="-30" y="25" width="60" height="70" rx="8" fill="#C19A6B" opacity="0.3"/>
+    
+    <!-- Decorations sur l'habit -->
+    <g stroke="#C19A6B" stroke-width="2" fill="none">
+      <line x1="-20" y1="40" x2="20" y2="40"/>
+      <line x1="-15" y1="50" x2="15" y2="50"/>
+      <line x1="-20" y1="60" x2="20" y2="60"/>
+    </g>
+  </g>
+  
+  <text x="100" y="230" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0B614B">Directeur</text>
+</svg>

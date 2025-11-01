@@ -1,0 +1,49 @@
+<svg width="200" height="250" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="libGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#f8f8f8" />
+      <stop offset="100%" style="stop-color:#e8e8e8" />
+    </linearGradient>
+  </defs>
+  
+  <rect width="200" height="250" fill="url(#libGradient)"/>
+  
+  <!-- Portrait bibliothécaire -->
+  <g transform="translate(100,125)">
+    <!-- Visage -->
+    <circle cx="0" cy="-20" r="35" fill="#DEB887"/>
+    
+    <!-- Hijab -->
+    <path d="M-40,-50 Q0,-65 40,-50 L40,-10 Q30,5 20,5 L-20,5 Q-30,5 -40,-10 Z" fill="#4A4A4A"/>
+    
+    <!-- Yeux -->
+    <circle cx="-10" cy="-25" r="2" fill="#000"/>
+    <circle cx="10" cy="-25" r="2" fill="#000"/>
+    
+    <!-- Lunettes -->
+    <g stroke="#8B4513" stroke-width="2" fill="none">
+      <circle cx="-10" cy="-25" r="8"/>
+      <circle cx="10" cy="-25" r="8"/>
+      <line x1="-2" y1="-25" x2="2" y2="-25"/>
+    </g>
+    
+    <!-- Nez -->
+    <ellipse cx="0" cy="-15" rx="2" ry="5" fill="#CD853F"/>
+    
+    <!-- Bouche -->
+    <ellipse cx="0" cy="-8" rx="3" ry="1" fill="#8B4513"/>
+    
+    <!-- Habit -->
+    <rect x="-30" y="15" width="60" height="70" rx="8" fill="#2F4F4F"/>
+    <rect x="-25" y="20" width="50" height="60" rx="6" fill="#87CEEB" opacity="0.5"/>
+    
+    <!-- Livre dans les mains -->
+    <rect x="-12" y="45" width="24" height="18" rx="2" fill="#8B4513"/>
+    <rect x="-10" y="47" width="20" height="14" fill="#F5DEB3"/>
+    <line x1="-5" y1="50" x2="5" y2="50" stroke="#0B614B" stroke-width="1"/>
+    <line x1="-5" y1="53" x2="5" y2="53" stroke="#0B614B" stroke-width="1"/>
+    <line x1="-5" y1="56" x2="5" y2="56" stroke="#0B614B" stroke-width="1"/>
+  </g>
+  
+  <text x="100" y="230" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0B614B">Bibliothécaire</text>
+</svg>
